@@ -1,4 +1,23 @@
+# Environnement Python
 .venv/
+venv/
 __pycache__/
+*.pyc
+
+# Données personnelles : ne jamais publier
+documents/*
+!documents/README.md
 chroma_db/
-documents/
+eval_questions.json
+experiments_details.json
+*.pdf
+
+# Secrets
+.env
+.env.*
+
+# Éditeurs et système
+.vscode/
+.idea/
+*.swp
+.DS_Store
