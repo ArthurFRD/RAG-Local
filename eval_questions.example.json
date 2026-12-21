@@ -1,0 +1,12 @@
+[
+  {
+    "question": "Which countries am I looking for an internship in?",
+    "chunk_keyword": "switzerland",
+    "answer_keywords": ["switzerland"]
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "chunk_keyword": null,
+    "answer_keywords": null
+  }
+]
